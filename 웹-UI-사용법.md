@@ -9,7 +9,7 @@
 
 > $APP_URL/todo/new
 
-[Todo 생성](https://github.com/malkoG/TodoQuest/blob/master/images/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202018-11-04%20%EC%98%A4%ED%9B%84%2011.28.00.png?raw=true)
+![Todo 생성](https://github.com/malkoG/TodoQuest/blob/master/images/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202018-11-04%20%EC%98%A4%ED%9B%84%2011.28.00.png?raw=true)
 
 # Todo 수정 화면
 
